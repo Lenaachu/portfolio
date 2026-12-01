@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Lena Achu Viju, Electronics and Communication Engineering graduate and Embedded Software Trainee.">
+  <title>Lena Achu Viju | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">L<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Lena Achu Viju.</span></h1>
+        <h2>Electronics &amp; Communication Engineer<br><em>Building practical technology solutions.</em></h2>
+        <p class="hero-text">I’m an ECE graduate with an interest in embedded software, Linux-based systems and software development. I enjoy learning new technologies and turning ideas into useful, reliable solutions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>Based in Kerala, India</span><span>·</span><span>Embedded Software Trainee</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract technology illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>hello_world.c</span></div>
+          <pre><span class="code-muted">01</span> <b>#include</b> &lt;stdio.h&gt;
+
+<span class="code-muted">02</span> <b>int</b> main() {
+<span class="code-muted">03</span>   printf(<span class="code-string">"Hello, world!"</span>);
+<span class="code-muted">04</span>   <b>return</b> 0;
+<span class="code-muted">05</span> }</pre>
+          <div class="code-foot"><span class="pulse"></span> Always learning. Always building.</div>
+        </div>
+        <div class="floating-tag tag-one">Embedded Systems</div>
+        <div class="floating-tag tag-two">Problem Solving</div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div class="container strip-inner"><span>CURIOUS MIND</span><b>+</b><span>ENGINEERING FOUNDATION</span><b>+</b><span>CONTINUOUS LEARNING</span></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I’m an Electronics and Communication Engineering graduate who enjoys working at the intersection of hardware and software.</p>
+        <div class="about-detail">
+          <p>My learning journey has introduced me to embedded systems, Linux internals, programming and web technologies. In my current training role, I’m developing my understanding of Linux-based platforms, middleware and collaborative software workflows.</p>
+          <p>I’m eager to grow as an engineer, contribute to meaningful projects and take on opportunities that strengthen my technical and problem-solving skills.</p>
+          <div class="mini-facts"><div><strong>7.81</strong><span>B.Tech CGPA</span></div><div><strong>2025</strong><span>Graduation year</span></div><div><strong>ECE</strong><span>Engineering</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills &amp; technologies</h2><p class="section-intro">Technologies and areas I have studied, practised or worked with.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="chips"><span>C</span><span>C++</span><span>Python</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>Embedded &amp; Systems</h3><div class="chips"><span>Embedded Systems</span><span>Embedded Linux</span><span>Linux Internals</span><span>Microcontrollers</span><span>RDK Stack</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Web &amp; Databases</h3><div class="chips"><span>HTML</span><span>CSS</span><span>PostgreSQL</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⎇</div><h3>Tools &amp; Concepts</h3><div class="chips"><span>Git</span><span>GitHub</span><span>OpenCV</span><span>MediaPipe</span><span>NodeMCU</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Where I'm growing</h2></div>
+      <article class="timeline-card">
+        <div class="timeline-top"><div><p class="eyebrow">SEP 2025 — PRESENT</p><h3>Innogate Solutions</h3><p class="role">Embedded Software Trainee <span>·</span> Trivandrum, Kerala</p></div><span class="work-mark">IS</span></div>
+        <ul class="clean-list">
+          <li>Developing a solid understanding of Linux internals, including processes, inter-process communication (IPC) and file system concepts.</li>
+          <li>Learning RDK stack architecture, middleware components and the build environment.</li>
+          <li>Gaining hands-on experience with Git and GitHub for version control, code collaboration and change tracking.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects I've worked on</h2><p class="section-intro">A mix of embedded engineering and web development projects.</p></div>
+        <div class="project-grid">
+          <article class="project-card featured"><div class="project-number">01</div><div class="project-content"><p class="project-type">EMBEDDED SYSTEMS · COMPUTER VISION</p><h3>AI-Based Smart Wheelchair</h3><p>A hands-free mobility concept that uses head movement to control wheelchair direction. OpenCV and MediaPipe Face Mesh are used for head-pose detection, while a NodeMCU-based controller operates the motors. An ultrasonic sensor helps detect obstacles and stop the wheelchair for added safety.</p><div class="chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>NodeMCU</span><span>Ultrasonic Sensor</span></div></div></article>
+          <article class="project-card"><div class="project-number">02</div><div class="project-content"><p class="project-type">EMBEDDED SYSTEMS · MINI PROJECT</p><h3>Footstep Power Generation in Train</h3><p>An embedded controller-based concept designed to generate electrical power from footsteps in a train, with real-time energy monitoring.</p><div class="chips"><span>Embedded Controller</span><span>Energy Monitoring</span></div></div></article>
+          <article class="project-card"><div class="project-number">03</div><div class="project-content"><p class="project-type">WEB DEVELOPMENT</p><h3>Portfolio Website</h3><p>A responsive personal website created to present my background, technical skills and project work in one place.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+          <article class="project-card"><div class="project-number">04</div><div class="project-content"><p class="project-type">WEB DEVELOPMENT</p><h3>To-Do List Webpage</h3><p>A responsive task-management webpage designed to help users organise and keep track of everyday tasks.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">05 / EDUCATION</p><h2>Academic background</h2></div>
+      <div class="education-list">
+        <article class="education-item"><div class="edu-year">2021 — 2025</div><div><h3>B.Tech in Electronics and Communication Engineering</h3><p>Saintgits College of Engineering, Kottayam</p></div><strong>7.81 CGPA</strong></article>
+        <article class="education-item"><div class="edu-year">2021</div><div><h3>Higher Secondary Education</h3><p>Citadel Residential School, Ranny</p></div><strong>92.6%</strong></article>
+        <article class="education-item"><div class="edu-year">2019</div><div><h3>Secondary Education</h3><p>Citadel Residential School, Ranny</p></div><strong>88.8%</strong></article>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="certifications">
+      <div class="container cert-row"><div><p class="eyebrow">06 / LEARNING</p><h2>Certifications &amp; training</h2></div><div class="cert-list"><div><span class="cert-dot"></span><p><strong>NPTEL — Internet of Things</strong><small>Silver Medal</small></p></div><div><span class="cert-dot"></span><p><strong>BSNL RTTC, Trivandrum</strong><small>Broadband, fibre optics and telecom network operations</small></p></div><div><span class="cert-dot"></span><p><strong>TECHMAGHI</strong><small>Electric vehicle systems, battery management and motor control design</small></p></div><div><span class="cert-dot"></span><p><strong>ASAP Skill Park, Perumbavoor</strong><small>LED light circuit design and system assembly</small></p></div></div></div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">07 / CONTACT</p><h2>Let's connect.</h2><p class="contact-text">I'm open to opportunities where I can learn, contribute and grow. Feel free to reach out.</p>
+      <div class="contact-links"><a href="mailto:lenaachu2003@gmail.com">lenaachu2003@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/lena-achu-viju-3989bb235/" target="_blank" rel="noreferrer">LinkedIn Profile <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Lena Achu Viju</span><a href="#home">Back to top ↑</a><span>Designed with curiosity.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
